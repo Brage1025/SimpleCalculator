@@ -24,13 +24,17 @@ begin
       else
       begin
         writeln('Error: Division by zero!');
+        writeln('Press Enter to exit...');
+        readln;
         exit;
       end;
     else
       writeln('Error: Invalid operator!');
+      writeln('Press Enter to exit...');
+      readln;
       exit;
   end;
 
   writeln(num1:0:2, ' ', op, ' ', num2:0:2, ' = ', result:0:2);
-  readln;   // keeps the window open
+  readln;            
 end.
