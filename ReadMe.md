@@ -76,7 +76,7 @@ The project is intentionally simple – its purpose is to demonstrate Pascal’s
    This produces an executable (`calc.exe` on Windows, `calc` on Linux/macOS).
 4. **Run** the program:
    - Windows: `calc.exe`(Just running this in the terminal will open Window's standard calculator, make sure you open the .exe made in the poject folder.)
-   - Linux/macOS: `./calc`(Should be the same as above, but I don't own a Linux nor macOS so can't test this.)
+   - Linux/macOS: `./calc`(Should be the same as above, but I don't own a Linux nor macOS so I can't test this.)
 5. Follow the on‑screen prompts to perform a calculation.
 
 ---
